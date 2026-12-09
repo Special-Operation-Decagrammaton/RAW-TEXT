@@ -338,7 +338,7 @@
 1820008632-SkillEffectNameJp = "EXスキルの追加消耗コスト軽減"
 1820008632-SkillEffectDescriptionJp = "[c][007eff]数値[-][/c]分、可変コストスキルの追加コスト減少"
 1820008632-SkillEffectAdditionalDescJp = "重複不可"
-388966326-SkillEffectNameJp = "過負荷付与"
+388966326-SkillEffectNameJp = "コストオーバー"
 388966326-SkillEffectDescriptionJp = "生徒が編成可能な最大数まで編成されていて、誰も退却していない場合、保有コストを5コストまで超過して使用可能、超過分はマイナスコストに転換"
 388966326-SkillEffectAdditionalDescJp = "重複不可"
 1497341547-SkillEffectNameJp = "悪行"
