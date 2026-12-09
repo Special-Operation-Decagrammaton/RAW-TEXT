@@ -342,7 +342,7 @@
 1820008632-SkillEffectNameKr = "EX 스킬 추가 소모 코스트 절감"
 1820008632-SkillEffectDescriptionKr = "대상이 EX 스킬 코스트를 추가로 소모 가능할 경우, EX 스킬 추가 소모 코스트 [c][007eff]1[-][/c] 감소"
 1820008632-SkillEffectAdditionalDescKr = "중첩 불가"
-388966326-SkillEffectNameKr = "과부화 부여"
+388966326-SkillEffectNameKr = "코스트 과부하"
 388966326-SkillEffectDescriptionKr = "학생이 편성 가능한 최대 수만큼 편성되었고 아무도 퇴각하지 않은 경우 보유 코스트를 [c][007eff]5코스트[-][/c]까지 초과하여 사용 가능, 초과분은 음수 코스트로 전환"
 388966326-SkillEffectAdditionalDescKr = "중첩 불가"
 1497341547-SkillEffectNameKr = "악행"
